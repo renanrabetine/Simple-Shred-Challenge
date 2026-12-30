@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0b0c0e">
+<title>The Simple Shred Challenge • Lose up to 11 lb on the scale in 15 days</title>
+<meta name="description" content="15 days, 3 meals a day, zero crazy diets. Calculate your calories and get daily menus and a workout plan. Free, no sign-up.">
+<meta property="og:title" content="The Simple Shred Challenge • 15 days, 3 meals a day">
+<meta property="og:description" content="Take the 15-day challenge. Get 6 daily menus and a workout plan matched to you. Free, no sign-up.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="en_US">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:ital,wght@0,600;0,700;1,700&display=swap">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="landing.css">
+<link rel="stylesheet" href="portal.css">
+<link rel="stylesheet" href="features.css">
+<script defer src="menus.js"></script>
+<script defer src="portal.js"></script>
+<script defer src="features.js"></script>
+<script defer src="tools.js"></script>
+<script defer src="app.js"></script>
+</head>
+<body>
+<a class="skip" href="#calculadora">Skip to the calculator</a>
+
+<header id="top"><div class="wide">
+ <a href="#inicio" class="brand" aria-label="The Simple Shred Challenge, home"><svg width="39" height="34" viewBox="0 0 48 40" aria-hidden="true"><path fill="currentColor" d="M13 2H48L40 11H17L14 15H39L24 34H0L8 25H21L24 21H0Z"/></svg><span>SIMPLE <em>SHRED</em> <small>CHALLENGE</small></span></a>
+ <nav id="links" aria-label="Main">
+  <div class="drop"><a href="#inicio">Home</a><button type="button" aria-expanded="false" aria-label="Open Home options"></button><div class="drop-panel">
+   <a href="#calculadora">Calorie Calculator</a><a href="#um-dia">A Day on the Challenge</a><a href="#como-funciona">How It Works</a><a href="#beneficios">What You Get</a></div></div>
+  <div class="drop"><a href="#plano">My Plan</a><button type="button" aria-expanded="false" aria-label="Open My Plan options"></button><div class="drop-panel">
+   <a href="#resumo">Meals and Workout Summary</a><a href="#enviar">Send on WhatsApp</a><a href="#calculadoras">More Calculators</a></div></div>
+  <div class="drop"><a href="#alimentacao">Nutrition</a><button type="button" aria-expanded="false" aria-label="Open Nutrition options"></button><div class="drop-panel">
+   <a href="#descobrir">Get My Challenge Meals</a><a href="#cardapios">My 6 Menus</a><a href="#dieta-funciona">Why It Works</a><a href="#compras">Shopping List</a><a href="#pdfs">Meal Plan PDFs</a></div></div>
+  <div class="drop"><a href="#treinos">Training</a><button type="button" aria-expanded="false" aria-label="Open Training options"></button><div class="drop-panel">
+   <a href="#encontrar">Find My Workout</a><a href="#treino-funciona">Why It Works</a><a href="#fichas">All 12 Workout Plans</a><a href="#videos">Exercise Videos</a></div></div>
+  <div class="drop"><a href="#duvidas">FAQ</a></div>
+ </nav>
+ <a class="btn compact cta" href="#calculadora">Start Now</a>
+ <button type="button" class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="links" aria-label="Menu"><i>&#xf0c9;</i></button>
+</div></header>
+
+<main>
+
+<!-- INÍCIO -->
+<div class="page" id="inicio" data-page="Lose up to 11 lb in 15 days">
+ <section class="hero"><div class="wrap">
+  <p class="hero-kicker">Take the 15-day challenge</p>
+  <h1><span class="h-small">Lose up to</span> <span class="h-big">11 lb</span> <span class="h-mid">on the scale in 15 days</span></h1>
+  <p class="lead">Three meals and one snack a day. Simple, affordable food you already know how to cook. No crazy diets. Just 15 days of showing up.</p>
+  <a class="btn compact" href="#calculadora">Start the Challenge <i>&#xf061;</i></a>
+  <p class="fine">“Up to 11 lb” is a ceiling, not an average. It includes water weight and varies from person to person. For educational purposes only. Check with a dietitian and a certified trainer before you start. <button type="button" data-info="health">About this number</button></p>
+ </div></section>
+
+ <section class="calc-section"><div class="wrap narrow">
+  <div class="calc-card" id="calculadora" tabindex="-1">
+   <h2>Step one: find your number</h2>
+   <p>It takes less than a minute. Your details never leave this browser.</p>
+   <div data-calc="inicio" data-button="Calculate My Calories"></div>
+   <button type="button" class="link" id="demo">Fill in an example</button>
+  </div>
+  <div id="resultado" tabindex="-1" hidden>
+   <h2>Your challenge target</h2>
+   <div data-numbers></div>
+   <div class="actions"><a class="btn compact" id="goFood" href="#cardapios">See My Meals <i>&#xf061;</i></a><a class="btn compact secondary" href="#encontrar">Build My Workout</a></div>
+  </div>
+ </div></section>
+
+ <section id="um-dia"><div class="wrap">
+  <div class="intro"><h2>Losing fat shouldn’t feel like a second job</h2>
+   <p>You know how it goes: six meals a day, pricey ingredients nobody can find, and a long list of foods you can’t touch. It lasts a week. This challenge is different. You eat breakfast, lunch, and dinner, built around bread, eggs, rice, beans, chicken, and potatoes. Plus one snack a day, and yes, it can be chocolate.</p></div>
+  <div class="day">
+   <ol class="meals">
+    <li><i>&#xf0f4;</i><div><h3>Breakfast</h3><p>Eggs on a French roll</p></div></li>
+    <li><i>&#xf185;</i><div><h3>Lunch</h3><p>Beef with rice, beans, and zucchini</p></div></li>
+    <li><i>&#xf186;</i><div><h3>Dinner</h3><p>Chicken with potatoes, salad, and vegetables</p></div></li>
+    <li class="extra"><i>&#xf2e7;</i><div><h3>Anytime Snack</h3><p>Fruit, bread with cheese, or a 40 g chocolate bar, whenever you want it</p></div></li>
+   </ol>
+   <img src="assets/1092730.jpg" width="1000" height="750" alt="Fruit bowl with strawberries, kiwi, mango, and blueberries" loading="lazy">
+  </div>
+  <p class="fine center">A real example from Menu 01. Portions change with your target.</p>
+ </div></section>
+
+ <section id="como-funciona"><div class="wrap">
+  <h2>How the challenge works</h2>
+  <ol class="steps">
+   <li><h3>Find your number</h3><p>Enter your sex, age, weight, height, and routine. See how much your body burns and how much to eat to lose fat.</p></li>
+   <li><h3>Pick your meals</h3><p>Six daily menus matched to your target. Choose the one that suits you and get a shopping list for the week.</p></li>
+   <li><h3>Get your workout</h3><p>Tell us how many days you have and what you want to focus on. We’ll match you with a plan, a weekly split, and exercise videos.</p></li>
+  </ol>
+ </div></section>
+
+ <section id="beneficios"><div class="wrap">
+  <div class="intro"><h2>Everything you need for the next 15 days. Free.</h2><p>What’s usually scattered across five websites, all in one place and tied to your number.</p></div>
+  <dl class="offers">
+   <div><dt><b>66</b> ready-made menus</dt><dd>6 options at each of 11 calorie levels. No more improvising when you’re hungry.</dd></div>
+   <div><dt><b>1</b> weekly shopping list per menu</dt><dd>On WhatsApp or as a PDF. Walk into the store knowing what to grab, and pay only for what you’ll use.</dd></div>
+   <div><dt><b>12</b> workout plans</dt><dd>From 3 to 6 days a week. Your training fits your schedule, not the other way around.</dd></div>
+   <div><dt><b>25</b> exercise videos</dt><dd>Watch the movement before your set and show up at the gym knowing what to do.</dd></div>
+   <div><dt><b>8</b> calculators</dt><dd>Swap one food for another, compare whey prices, or estimate your body fat.</dd></div>
+  </dl>
+ </div></section>
+</div>
+
+<!-- MEU PLANO -->
+<div class="page" id="plano" data-page="My Plan" hidden>
+ <section class="page-head"><div class="wrap"><h1>Your challenge plan</h1><p class="lead">Your meals and your training in one place, ready to take with you.</p></div></section>
+ <section id="resumo"><div class="wrap"><h2>Summary</h2><div class="pair" id="summary"></div>
+  <div class="send-row" id="enviar"><div><h3>Take it with you on WhatsApp</h3><p>Your meals and workout in a single message, for your own number or for whoever is taking the challenge with you.</p></div><button type="button" class="btn compact" data-send="plano"><i>&#xf1d8;</i> Send My Plan</button></div>
+ </div></section>
+ <section id="calculadoras"><div class="wrap"><div class="intro"><h2>More calculators</h2><p>Tap a tool to open it.</p></div><div id="toolGrid"></div><div id="tools"></div></div></section>
+</div>
+
+<!-- ALIMENTAÇÃO -->
+<div class="page" id="alimentacao" data-page="Nutrition" data-gate="descobrir" hidden>
+ <section class="page-head food"><div class="wrap"><h1>Real food. Right portions. 15 days.</h1><p class="lead">Breakfast, lunch, dinner, and a snack. Enter your details and get 6 daily menus that match your calorie target.</p></div></section>
+ <section><div class="wrap narrow"><div class="calc-card" id="descobrir" tabindex="-1"><h2>What does your challenge look like?</h2><p class="gate-note" role="status"></p><div data-calc="alimentacao" data-button="Get My Challenge Meals"></div></div></div></section>
+ <div id="dieta" hidden>
+  <section id="cardapios" tabindex="-1"><div class="wrap">
+   <div class="intro"><h2 id="dietTitle"></h2><p id="dietText"></p></div>
+   <ol class="menus" id="menus"></ol>
+   <div class="snack"><div><h3>Plus one Anytime Snack a day</h3><p>Choose just one option and eat it whenever you like. The one you select goes on your shopping list.</p></div><fieldset id="snacks" aria-label="Snack of the day"></fieldset></div>
+  </div></section>
+ </div>
+ <section id="dieta-funciona"><div class="wrap"><h2>Why this works</h2>
+  <p class="personal" id="dietWhy" hidden></p>
+  <div class="reasons">
+   <div><h3>You eat less than you burn</h3><p>That’s what makes your body use fat for energy. The calculator starts with your daily burn and subtracts 700 calories, never going below 1,300 for men and 1,100 for women.</p></div>
+   <div><h3>There’s protein in all three meals</h3><p>Eggs, chicken, beef, pork, or whey show up at breakfast, lunch, and dinner. Protein helps keep you full and hold on to muscle while you lose fat.</p></div>
+   <div><h3>It’s easy to repeat tomorrow</h3><p>Few ingredients, simple prep, and everyday grocery prices. The best diet is the one you can stick to, and a snack you choose yourself helps on the hard days.</p></div>
+  </div>
+ </div></section>
+ <div id="dietaLevar" hidden>
+  <section id="compras" tabindex="-1"><div class="wrap narrow"><div class="intro"><h2>Shopping list</h2><p>Pick a menu and get your list. Amounts cover one week, repeating the same menu for 7 days.</p></div>
+   <div class="chips" id="listChips" role="group" aria-label="Menu for the list"></div>
+   <div class="sheet"><h3 id="listTitle"></h3><ul id="listItems"></ul></div>
+   <div class="actions"><button type="button" class="btn compact" data-send="lista"><i>&#xf1d8;</i> Get It on WhatsApp</button><button type="button" class="btn compact secondary" id="listPdf">Download PDF</button></div>
+  </div></section>
+  <section id="pdfs" tabindex="-1"><div class="wrap narrow"><div class="intro"><h2>Your full meal plan as a PDF</h2><p id="pdfText"></p></div>
+   <div class="actions"><button type="button" class="btn compact" data-send="dieta"><i>&#xf1d8;</i> Send to My WhatsApp</button><a class="btn compact secondary" id="ownPdf" download>Download PDF (in Portuguese)</a></div>
+   <details class="fold"><summary>PDFs for other calorie levels (in Portuguese)</summary><ul class="pdf-list" id="otherPdfs"></ul></details>
+  </div></section>
+ </div>
+</div>
+
+<!-- TREINOS -->
+<div class="page" id="treinos" data-page="Training" data-gate="encontrar" hidden>
+ <section class="page-head gym"><div class="wrap"><h1>Training that fits your week</h1><p class="lead">Answer three questions and get a strength plan built around your routine for the challenge.</p></div></section>
+ <section><div class="wrap narrow"><div class="calc-card" id="encontrar" tabindex="-1"><h2>Find your ideal workout</h2><p class="gate-note" role="status"></p>
+  <form id="training">
+   <fieldset><legend>How many days a week can you train?</legend><div class="grid four" id="days"></div></fieldset>
+   <label>What do you want to focus on?<select id="focus" required><option value="">Select</option></select></label>
+   <label>Your lifting experience<select id="level" required><option value="">Select</option><option>Beginner</option><option>Intermediate</option><option>Advanced</option></select></label>
+   <label class="check"><input type="checkbox" id="adult" required> I’m 18 or older and will check this workout with a professional.</label>
+   <button class="btn">Find My Workout <i>&#xf061;</i></button>
+  </form></div></div></section>
+ <div id="treinoPronto" hidden><section id="meu-treino" tabindex="-1"><div class="wrap" id="suggested"></div></section></div>
+ <section id="treino-funciona"><div class="wrap"><h2>Why this training works</h2>
+  <p class="personal" id="trainWhy" hidden></p>
+  <div class="reasons">
+   <div><h3>It protects your muscle</h3><p>When you eat less, your body can lose both fat and muscle. Lifting is the signal that the muscle needs to stay.</p></div>
+   <div><h3>It respects your schedule</h3><p>Your plan is based on the days you have. A workout that fits your week is a workout that gets done, and consistency is what drives results.</p></div>
+   <div><h3>It gives you time to recover</h3><p>The split rotates muscle groups. While one part works, another rests and comes back stronger.</p></div>
+  </div>
+ </div></section>
+ <div id="fichasBox" hidden><section id="fichas" tabindex="-1"><div class="wrap"><div class="intro"><h2>All 12 workout plans</h2><p>Yours is highlighted. The others are here for when your routine changes. The PDFs are in Portuguese.</p></div><div class="chips" id="filters" role="group" aria-label="Days per week"></div><div id="library"></div></div></section></div>
+ <section id="videos"><div class="wrap"><div class="intro"><h2>Exercise videos</h2><p>Watch the movement before you start your set.</p></div>
+  <div class="video-tools"><label>Search exercises<input class="feature-input" id="exerciseSearch" type="search" placeholder="e.g., bench press, squat"></label><label>Muscle group<select id="exerciseGroup"></select></label></div>
+  <p class="video-status"><span id="videoCount" role="status"></span> <a id="videoSearchLink" target="_blank" rel="noopener noreferrer" hidden>Search on YouTube ↗</a></p>
+  <div id="videoCards"></div><div class="actions"><button type="button" class="btn compact secondary" id="moreVideos">See All Videos</button></div>
+  <p class="fine center">Videos come from outside channels. Stop if you feel pain, dizziness, or unwell. Chest pain or severe shortness of breath needs immediate care: call 911.</p>
+ </div></section>
+</div>
+
+<!-- DÚVIDAS -->
+<div class="page" id="duvidas" data-page="FAQ" hidden>
+ <section><div class="wrap narrow"><h1>Quick questions</h1><div id="guide"></div></div></section>
+</div>
+</main>
+
+<section id="comecar" class="final"><div class="wrap"><h2>Your 15 days start now</h2><p class="lead">It takes less than a minute. Free, no sign-up.</p><a class="btn compact" href="#calculadora">Start the Challenge <i>&#xf061;</i></a></div></section>
+
+<footer><div class="wide">
+ <div class="foot-grid">
+  <div><a href="#inicio" class="brand" aria-label="The Simple Shred Challenge, back to home"><svg width="39" height="34" viewBox="0 0 48 40" aria-hidden="true"><path fill="currentColor" d="M13 2H48L40 11H17L14 15H39L24 34H0L8 25H21L24 21H0Z"/></svg><span>SIMPLE <em>SHRED</em> <small>CHALLENGE</small></span></a><p>15 days. 3 meals a day. Zero crazy diets.</p></div>
+  <div><h3>Challenge</h3><a href="#plano">My Plan</a><a href="#alimentacao">Nutrition</a><a href="#treinos">Training</a><a href="#videos">Exercise Videos</a><a href="#enviar">Send on WhatsApp</a></div>
+  <div><h3>Calculators</h3><a href="#calc-flexivel">Easy Flexible Dieting</a><a href="#calc-avancada">Advanced Macros</a><a href="#calc-substituicao">Food Swaps</a><a href="#calc-whey">Whey Protein Value</a><a href="#calc-ciclo">Carb Cycling</a><a href="#calculadora">Basal Metabolic Rate</a><a href="#calc-gordura">Body Fat Percentage</a><a href="#calc-potencial">Genetic Potential</a></div>
+  <div><h3>About</h3><a href="#duvidas">FAQ</a><button type="button" data-info="health">Health and Safety</button><button type="button" data-info="privacy">Privacy Policy</button><button type="button" data-info="terms">Terms of Use</button></div>
+ </div>
+ <div class="foot-end"><span>© 2026 Renan Rabetine</span><span>Educational content for adults</span><a href="#inicio">Back to top ↑</a></div>
+</div></footer>
+
+<dialog id="infoDialog" aria-labelledby="title"><form method="dialog"><button aria-label="Close">×</button></form><h2 id="title"></h2><div id="text"></div></dialog>
+<dialog id="menuDialog" class="large" aria-labelledby="menuTitle"><form method="dialog"><button aria-label="Close">×</button></form><h2 id="menuTitle"></h2><div id="menuBody"></div></dialog>
+<dialog id="sendDialog" aria-labelledby="sendTitle"><form method="dialog"><button aria-label="Close">×</button></form><h2 id="sendTitle"></h2>
+ <div id="sharePdf" hidden><button type="button" class="btn" id="sharePdfButton"><i>&#xf1d8;</i> Share the PDF</button><p class="fine">Choose WhatsApp from your phone’s list. The message goes along with the file. If you’d rather send just the text, use the button below.</p></div>
+ <div id="whatsapp"><label>Message<textarea id="preview" readonly rows="9"></textarea></label>
+ <label>Your WhatsApp (optional)<input class="feature-input" id="number" type="tel" maxlength="28" autocomplete="off" placeholder="(555) 234-5678" aria-describedby="phoneHint sendError"><span class="hint" id="phoneHint">Leave it blank to choose a chat. Your number isn’t saved.</span></label><p id="sendError" role="alert" hidden></p>
+ <button type="button" class="btn" id="openWhats">Open WhatsApp ↗</button><p class="fine" id="attachNote"></p></div></dialog>
+<dialog id="player" aria-labelledby="playerTitle"><form method="dialog"><button aria-label="Close video">×</button></form><h2 id="playerTitle"></h2><div id="playerFrame"></div><p id="playerNote"></p><a id="playerLink" class="btn" target="_blank" rel="noopener noreferrer">Open on YouTube ↗</a></dialog>
+</body></html>

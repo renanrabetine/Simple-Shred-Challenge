@@ -1,0 +1,30 @@
+/* Vídeos */
+.video-tools{display:grid;grid-template-columns:2fr 1fr;gap:16px}
+.video-status{display:flex;flex-wrap:wrap;gap:6px 18px;margin:14px 0;font-size:15px}
+.video-status a,.video-card a{color:var(--lime)}
+#videoCards{display:grid;grid-template-columns:repeat(auto-fill,minmax(215px,1fr));gap:26px 18px}
+.video-card{display:flex;flex-direction:column}
+.video-play{position:relative;display:grid;place-items:center;width:100%;margin-bottom:12px;aspect-ratio:16/9;overflow:hidden;border-radius:14px;background:#1d2024}
+.video-play img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.8;transition:opacity .25s,transform .4s var(--ease)}
+.video-play:hover img{opacity:1;transform:scale(1.04)}
+.video-play i{position:relative;display:grid;place-items:center;width:46px;height:46px;border:1px solid var(--lime);border-radius:50%;background:#080b07cc;color:var(--lime);transition:background .2s,color .2s}
+.video-play:hover i{background:var(--lime);color:var(--ink)}
+.video-card small{font-size:13px;color:var(--muted)}
+.video-card h3{font-size:16px}
+.variant-note{font-size:13px;line-height:1.45;margin:4px 0}
+.video-card>a{margin-top:auto;padding:6px 0;font-size:14px}
+#player{width:min(92%,760px)}
+#playerFrame{margin:14px 0}
+#playerFrame:empty{display:none}
+#player iframe{display:block;width:100%;aspect-ratio:16/9;border:0;background:#000}
+
+/* WhatsApp */
+#whatsapp{display:grid;gap:16px}
+#sharePdf{margin-bottom:18px}
+#preview{display:block;width:100%;margin-top:7px;padding:14px;resize:vertical;background:#0c0e10;border:1px solid #3d4247;border-radius:11px;color:#eee;font:14px/1.55 var(--body)}
+#sendError{color:var(--amber);margin:0}
+#attachNote{margin:0}
+#attachNote:empty{display:none}
+#attachNote .btn{margin-bottom:12px;font-size:16px}
+@media(max-width:640px){.video-tools{grid-template-columns:1fr;gap:12px}#videoCards{grid-template-columns:1fr 1fr;gap:20px 12px}}
+@media(max-width:350px){#videoCards{grid-template-columns:1fr}}
